@@ -75,11 +75,3 @@ def get_dashboard_data():
         "alert_status": alert_status,
         "alert_message": alert_message,
     }
-
-
-# اختبار سريع للمنطق قبل ربطه بـ Flask
-if __name__ == "__main__":
-    set_budget(1000)
-    add_expense(150, "food", "lunch with freind")
-    data = get_dashboard_data()
-    print("📊  experience summary:", data)
